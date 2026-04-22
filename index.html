@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Personal Portfolio Website</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <div class="logo">
+     <a href="#">#Grace</a> 
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+<div class="menu-bar" onclick="toggleMenu()">
+  <span></span>
+  <span></span>
+  <span></span>
+</div>
+  </header>
+  <aside class="mobile-menu">
+ <ul>
+   <li><a href="#home" onclick="closeMenu()">Home</a></li>
+   <li><a href="#about" onclick="closeMenu()">About</a></li>
+   <li><a href="#skills" onclick="closeMenu()">Skills</a></li>
+   <li><a href="#projects" onclick="closeMenu()">Projects</a></li>
+   <li><a href="#contact" onclick="closeMenu()">Contact</a></li>
+ </ul>
+  </aside>
+  <script>
+    function toggleMenu(){
+      document.querySelector(".menu-bar").
+      classList.toggle("active");
+    
+      document.querySelector(".mobile-menu").
+      classList.toggle("active");
+    }
+
+    function closeMenu(){
+      document.querySelector(".menu-bar").
+      classList.remove("active");
+    
+      document.querySelector(".mobile-menu").
+      classList.remove("active");
+    }
+  </script>
+
+  
+<section id="home" class="section">
+  <img src="img.jpg" alt="">
+  <div class="hero-content">
+    <h1>Hi, I'm <span>Grace</span></h1>
+    <p>Welcome to my professional portfolio.</p>
+    <a href="#projects" class="btn">View My Work</a>
+  </div>
+</section>
+
+<section id="about" class="section">
+  <h2>About Me</h2>
+  <div class="container">
+   <strong>
+    <p>I'm Grace is an IT student based in Mizan Tepi University, driven by a deep interest in bridging technology and everyday problem-solving. Currently pursuing a Bachelor's degree in Information Technology, I have developed hands-on experience in web development, database management, and network fundamentals.</p>
+ <p>I believe that clean code and thoughtful design create powerful tools. I'm always learning — from modern JavaScript frameworks to cloud computing essentials. Outside the classroom, I love contributing to open-source, attending hackathons, and mentoring junior students.</p>
+ <p>My goal: to become a full-stack developer and cybersecurity advocate, delivering secure and inclusive digital experiences.</p>
+   </strong>
+</div>
+</section>
+
+<section id="skills" class="section">
+  <h2>My Skills</h2>
+  <div class="skills-grid">
+    <div class="skill-card">HTML/CSS</div>
+    <div class="skill-card">JavaScript</div>
+    <div class="skill-card">MySQL</div>
+    <div class="skill-card">Basic Cisco CLI</div>
+  </div>
+</section>
+
+<section id="projects" class="section">
+  <h2>My Projects</h2>
+  <div class="project-gallery">
+    <div class="project-item">
+      <h3>Project One</h3>
+      <p>Creating VLAN</p>
+    </div>
+    <div class="project-gallery">
+    <div class="project-item">
+      <h3>Project Two</h3>
+      <p>Library Management Sysetm</p>
+    </div>
+    <div class="project-gallery">
+    <div class="project-item">
+      <h3>Project Three</h3>
+      <p>Personal Portfolio Website</p>
+  </div>
+</section>
+
+<section id="contact" class="section">
+  <h2>Contact Me</h2>
+  <form id="contact-form">
+    <input type="text" placeholder="Tseganeh" required>
+    <input type="email" placeholder="tsegishgrace@gmail.come" required>
+    <textarea placeholder="Your Message"></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+</body>
+
+</html>
